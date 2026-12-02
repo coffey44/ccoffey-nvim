@@ -31,6 +31,8 @@ return  -- Treesitter package
         "twig",
         "c_sharp",
         "rust",
+        "c",
+        "clang",
       })
 
       -- Enable Tree-sitter highlighting for supported filetypes.
