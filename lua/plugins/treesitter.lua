@@ -32,7 +32,6 @@ return  -- Treesitter package
         "c_sharp",
         "rust",
         "c",
-        "clang",
       })
 
       -- Enable Tree-sitter highlighting for supported filetypes.
