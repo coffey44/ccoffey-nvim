@@ -32,6 +32,13 @@ return  -- Treesitter package
         "c_sharp",
         "rust",
         "c",
+
+        -- Doc & comment parsers (matches your languages above)
+        "jsdoc",   -- JS, TS, JSX, TSX, Astro, Svelte, Vue
+        "luadoc",  -- Lua
+        "javadoc", -- Java
+        "doxygen", -- C, C#
+        "comment", -- TODO, FIXME, NOTE across all languages
       })
 
       -- Enable Tree-sitter highlighting for supported filetypes.
